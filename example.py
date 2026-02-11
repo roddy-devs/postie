@@ -1,6 +1,6 @@
-"""Example usage of Postie"""
+"""Example usage of Postiee"""
 
-from postie import PostieClient
+from postiee import PostieClient
 
 # Initialize client
 client = PostieClient(server_token="your-postmark-server-token")
@@ -9,7 +9,7 @@ client = PostieClient(server_token="your-postmark-server-token")
 response = client.send_email(
     from_email="support@nomadicinfluence.com",
     to="user@example.com",
-    subject="Hello from Postie",
+    subject="Hello from Postiee",
     html_body="<h1>Hello!</h1><p>This is a test email.</p>",
     text_body="Hello! This is a test email.",
     tag="test",

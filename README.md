@@ -1,17 +1,17 @@
-# Postie
+# Postiee
 
 A minimal Python client for the Postmark API.
 
 ## Installation
 
 ```bash
-pip install postie
+pip install postiee
 ```
 
 ## Quick Start
 
 ```python
-from postie import PostieClient
+from postiee import PostieClient
 
 # Initialize client
 client = PostieClient(server_token="your-postmark-server-token")
@@ -20,7 +20,7 @@ client = PostieClient(server_token="your-postmark-server-token")
 response = client.send_email(
     from_email="support@nomadicinfluence.com",
     to="user@example.com",
-    subject="Hello from Postie",
+    subject="Hello from Postiee",
     html_body="<h1>Hello!</h1><p>This is a test email.</p>",
     text_body="Hello! This is a test email."
 )
@@ -95,11 +95,11 @@ client.send_template_email(
 
 ### Option 1: Use Django Email Backend (Recommended)
 
-Configure Postie as your Django email backend:
+Configure Postiee as your Django email backend:
 
 ```python
 # settings.py
-EMAIL_BACKEND = 'postie.django_backend.PostieEmailBackend'
+EMAIL_BACKEND = 'postiee.django_backend.PostieEmailBackend'
 POSTMARK_SERVER_TOKEN = os.getenv('POSTMARK_SERVER_TOKEN')
 DEFAULT_FROM_EMAIL = 'support@nomadicinfluence.com'
 ```
@@ -132,7 +132,7 @@ email.send()
 
 ```python
 # utils/email.py
-from postie import PostieClient
+from postiee import PostieClient
 from django.conf import settings
 
 postmark = PostieClient(server_token=settings.POSTMARK_SERVER_TOKEN)
@@ -150,7 +150,7 @@ def send_welcome_email(user_email, user_name):
 ## Error Handling
 
 ```python
-from postie import PostieClient, PostieAPIError, PostieError
+from postiee import PostieClient, PostieAPIError, PostieError
 
 try:
     client.send_email(...)

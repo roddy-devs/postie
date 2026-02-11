@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "postiee"
-version = "0.1.0"
+version = "0.1.1"
 description = "A minimal Python client for the Postmark API"
 readme = "README.md"
 authors = [
@@ -37,4 +37,4 @@ Repository = "https://github.com/roddy-devs/postie"
 Issues = "https://github.com/roddy-devs/postie/issues"
 
 [tool.setuptools.packages.find]
-include = ["postie*"]
+include = ["postiee*"]
